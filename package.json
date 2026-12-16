@@ -1,0 +1,40 @@
+{
+  "name": "owl-pg-ledger",
+  "version": "0.1.0",
+  "description": "PostgreSQL double-entry accounting starter kit with deterministic balances, period closures and a hash-chained audit trail.",
+  "license": "MIT",
+  "author": "Florian Sinama",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsinama/owl-pg-ledger.git"
+  },
+  "keywords": [
+    "postgresql",
+    "ledger",
+    "double-entry",
+    "accounting",
+    "audit-trail",
+    "sql"
+  ],
+  "type": "module",
+  "files": [
+    "sql",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "lint": "biome check . && tsc -p tsconfig.json",
+    "format": "biome check --write .",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "pg": "^8.23.1",
+    "typescript": "^7.0.2"
+  }
+}

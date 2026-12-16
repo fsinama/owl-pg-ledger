@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">owl-pg-ledger</title>
+  <desc id="desc">Double-entry ledger kit for PostgreSQL</desc>
+  <rect width="1280" height="320" fill="#0f172a"/>
+  <g fill="none" stroke="#2456d3" stroke-width="2" opacity="0.35">
+    <circle cx="1110" cy="160" r="120"/>
+    <circle cx="1110" cy="160" r="84"/>
+    <circle cx="1110" cy="160" r="48"/>
+  </g>
+  <circle cx="1110" cy="160" r="14" fill="#2456d3"/>
+  <rect x="96" y="96" width="56" height="6" rx="3" fill="#2456d3"/>
+  <text x="96" y="80" fill="#94a3b8" font-family="'Avenir Next', 'Century Gothic', Futura, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="4">OWL ECOSYSTEM</text>
+  <text x="96" y="182" fill="#f8fafc" font-family="'Avenir Next', 'Century Gothic', Futura, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1">owl-pg-ledger</text>
+  <text x="96" y="234" fill="#cbd5e1" font-family="'Avenir Next', 'Century Gothic', Futura, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="400">Double-entry ledger kit for PostgreSQL</text>
+</svg>
